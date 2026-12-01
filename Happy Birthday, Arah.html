@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday, Arah</title>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#fff7fb;--grid:#ffe0ef;--ink:#2a1a2e;--pink:#ec3a8c;--pinkd:#c4226f;--pink2:#ffc2e0;--card:#ffe9f4;--cink:#3a1030;--yel:#ffe26b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a0f24;--grid:#3d1a36;--ink:#ffe9f5;--pink2:#7a2a5e;--card:#4a1d45;--cink:#ffe3f3}}
+:root[data-theme="dark"]{--bg:#2a0f24;--grid:#3d1a36;--ink:#ffe9f5;--pink2:#7a2a5e;--card:#4a1d45;--cink:#ffe3f3}
+body{margin:0;min-height:100vh;overflow-x:hidden;font:17px/1.5 "Pixelify Sans","Trebuchet MS",sans-serif;color:var(--ink);background-color:var(--bg);
+background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+svg{display:block;image-rendering:pixelated}
+nav{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:14px 18px}
+.lg{display:flex;align-items:center;gap:8px;font-size:24px;font-weight:700}.lg svg{width:26px}
+.pill{font:700 12px/1 Silkscreen,monospace;text-transform:uppercase;padding:12px 16px;background:var(--pink);color:#fff;border:0;border-radius:99px;cursor:pointer}
+.hero{position:relative;z-index:1;overflow:hidden;text-align:center;padding:10px 16px 180px}
+.hb{margin:22px 0 8px;font-size:clamp(40px,12.5vw,86px);line-height:1;font-weight:700}
+.hb .w{display:inline-block;white-space:nowrap}
+.hb .w span{display:inline-block;animation:bn 1.2s steps(3) infinite}
+@keyframes bn{50%{transform:translateY(-9px)}}
+.hb em{font-style:normal;color:var(--pink);text-shadow:4px 4px 0 var(--pink2)}
+.sub{max-width:420px;margin:0 auto}
+.gw{position:relative;width:150px;margin:26px auto 0;animation:fl 2.4s steps(4) infinite}
+@keyframes fl{50%{transform:translateY(-12px)}}
+.bub{position:absolute;right:-66px;top:-26px;width:58px;height:44px;background:var(--card);border:3px solid var(--ink);border-radius:12px;display:grid;place-items:center}
+.bub svg{width:22px}
+.cl{position:absolute;width:110px;animation:dr linear infinite}.cl svg{width:100%}
+@keyframes dr{from{transform:translateX(-160px)}to{transform:translateX(110vw)}}
+.land{position:absolute;left:0;right:0;bottom:0;height:150px;pointer-events:none}
+.land div{position:absolute}
+.gs{left:0;right:0;bottom:0;height:34px;background:var(--pink2)}
+.hl{bottom:0;height:80px;background:var(--pink)}
+.tr{bottom:40px}.tr svg{width:100%}
+.pz{position:relative;z-index:2;background:var(--pink);padding:72px 14px 44px}
+.in{max-width:600px;margin:0 auto}
+.lb{text-align:center;color:#fff;font:700 11px/1 Silkscreen,monospace;letter-spacing:2px;text-transform:uppercase;margin-bottom:16px}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:16px}
+.tab{font:700 12px/1 Silkscreen,monospace;text-transform:uppercase;padding:12px 16px;border-radius:99px;border:2px solid #fff;background:transparent;color:#fff;cursor:pointer}
+.tab.on{background:#fff;color:var(--pinkd)}
+.card{background:var(--card);color:var(--cink);border-radius:18px;padding:22px 18px;box-shadow:0 6px 0 var(--pinkd)}
+.pn{display:none;text-align:center}.pn.on{display:block;animation:pi .35s steps(5)}
+@keyframes pi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.ck{position:relative;width:204px;margin:38px auto 16px;cursor:pointer;animation:fl 3s steps(4) infinite}
+.ck svg{width:100%}
+.fm{position:absolute;top:-26px;width:18px}
+.fm svg{width:100%;transform-origin:50% 100%;animation:fk .35s steps(2) infinite}
+@keyframes fk{50%{transform:scale(.85,1.12)}}
+.out .fm{display:none}
+.btn{font:700 13px/1 Silkscreen,monospace;text-transform:uppercase;padding:14px 18px;border:3px solid var(--ink);border-radius:12px;background:var(--yel);color:#2a1a2e;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+.btn:active{transform:translate(3px,3px);box-shadow:none}
+.msg{margin:14px 0 0;min-height:24px}
+.tk{display:none;position:relative;margin:22px auto 0;max-width:430px;overflow:hidden;text-align:left;background:var(--yel);color:#2a1a2e;border:3px solid #2a1a2e;border-radius:12px}
+.tk.on{display:flex;animation:tin .7s steps(7)}
+@keyframes tin{from{transform:translateY(40px) rotate(-6deg);opacity:0}to{transform:none;opacity:1}}
+.st{width:62px;background:var(--pink);display:grid;place-items:center;border-right:3px dashed #2a1a2e}.st svg{width:30px}
+.tb2{flex:1;padding:14px 14px 14px 16px}
+.tt{font:700 14px/1.2 Silkscreen,monospace;text-transform:uppercase}
+.tb2 p{margin:6px 0;font-size:15px;line-height:1.35}
+.cdn{display:inline-block;font:700 12px/1.3 Silkscreen,monospace;background:#2a1a2e;color:var(--yel);padding:6px 8px;border-radius:6px}
+.ash{position:absolute;inset:0;z-index:2;display:grid;place-items:center;background:linear-gradient(#1c1010,#3a1f14);color:#ff7a2f;font:700 22px/1 Silkscreen,monospace;text-transform:uppercase;clip-path:inset(100% 0 0 0);pointer-events:none}
+.burn .ash{animation:sw 4s linear forwards}
+@keyframes sw{to{clip-path:inset(0 0 0 0)}}
+.ash span{opacity:0}.done .ash span{opacity:1}
+.fr{position:absolute;left:0;right:0;bottom:-30px;z-index:3;height:30px;display:flex;justify-content:space-around;align-items:flex-end;pointer-events:none;animation:fu 4s linear forwards}
+@keyframes fu{to{bottom:100%}}
+.fr svg{width:24px;transform-origin:50% 100%;animation:fk .3s steps(2) infinite}
+.em{position:absolute;z-index:3;width:5px;height:5px;background:#ff9a1f;animation:ef 1.2s linear forwards}
+@keyframes ef{to{transform:translateY(-110px);opacity:0}}
+.gd{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.gc{background:var(--bg);color:var(--ink);border:3px solid var(--pink);border-radius:14px;padding:16px;font-weight:600}
+.gc .ic{width:28px;margin:0 auto 8px}
+.rs{margin:0;padding:0;text-align:left}
+.rs li{list-style:none;position:relative;margin:8px 0;padding:11px 12px 11px 36px;border-radius:12px;background:var(--bg);color:var(--ink);animation:pi .4s steps(5) both}
+.rs li:before{content:"";position:absolute;left:14px;top:17px;width:10px;height:10px;background:var(--pink);box-shadow:3px 3px 0 var(--pink2)}
+.rs li:nth-child(2){animation-delay:.1s}.rs li:nth-child(3){animation-delay:.2s}.rs li:nth-child(4){animation-delay:.3s}.rs li:nth-child(5){animation-delay:.4s}
+.env{background:none;border:0;cursor:pointer;width:112px;padding:0;animation:wg 1s steps(4) infinite}
+@keyframes wg{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+.ltr{display:none;margin-top:14px;text-align:left;white-space:pre-line;line-height:1.6;background:#fffdf0;color:#3a1030;border:3px solid #2a1a2e;border-radius:12px;padding:18px;min-height:110px}
+.ltr.on{display:block}
+.ft{text-align:center;margin:22px 0 0;color:#fff;font:700 10px/1.6 Silkscreen,monospace;text-transform:uppercase}
+#cv{position:fixed;inset:0;pointer-events:none;z-index:6}
+.fx{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:4}
+.f{position:absolute;top:-30px;animation:fa linear infinite;opacity:.85}
+@keyframes fa{to{transform:translateY(115vh)}}
+.sp{position:fixed;pointer-events:none;z-index:7;width:8px;height:8px;animation:sf .7s steps(6) forwards}
+@keyframes sf{to{transform:translateY(-40px);opacity:0}}
+.tab:focus-visible,.btn:focus-visible,.env:focus-visible,.pill:focus-visible{outline:3px solid #4cc3ff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.001s!important;animation-iteration-count:1!important}}
+</style>
+</head>
+<body>
+<canvas id="cv"></canvas>
+<div class="fx" id="fx"></div>
+<nav><div class="lg"><span id="lgi"></span>for Arah</div><button class="pill" id="go">Kejutan ↓</button></nav>
+<header class="hero" id="hero">
+  <h1 class="hb"><span id="h1"></span><br><em id="nm"></em></h1>
+  <p class="sub">Selamat ulang tahun ya! Hari ini hari kamu, nikmatin sepuasnya.</p>
+  <div class="gw"><div class="bub" id="bub"></div><div id="gh" style="width:150px"></div></div>
+  <div class="land">
+    <div class="gs j"></div>
+    <div class="hl j" style="left:0;width:36%"></div><div class="hl j" style="right:0;width:36%"></div>
+    <div class="tr" data-t style="left:3%;width:70px"></div><div class="tr" data-t style="left:21%;width:46px;bottom:46px"></div>
+    <div class="tr" data-t style="right:3%;width:70px"></div><div class="tr" data-t style="right:21%;width:46px;bottom:46px"></div>
+  </div>
+</header>
+<section class="pz" id="pz">
+  <div class="in">
+    <div class="lb">Kejutan buat kamu</div>
+    <div class="tabs">
+      <button class="tab on" data-p="p1">Kue</button>
+      <button class="tab" data-p="p2">Doa</button>
+      <button class="tab" data-p="p3">Alasan</button>
+      <button class="tab" data-p="p4">Hadiah</button>
+    </div>
+    <div class="card">
+      <div class="pn on" id="p1">
+        <div class="ck" id="ck"><div id="cks"></div><div class="fm" style="left:45px"></div><div class="fm" style="left:93px"></div><div class="fm" style="left:141px"></div></div>
+        <button class="btn" id="blow">Tiup lilin</button>
+        <p class="msg" id="msg">Make a wish dulu ya, baru tiup lilinnya.</p>
+        <div class="tk" id="tk">
+          <div class="st" id="sti"></div>
+          <div class="tb2">
+            <div class="tt">Tiket minta apa aja</div>
+            <p>Minta apa aja ke aku, selama aku bisa lakuin dan bisa aku beliin.</p>
+            <p>Berlaku cuma tanggal 5 Desember 2026. Lewat dari itu, tiketnya hangus.</p>
+            <span class="cdn" id="cd"></span>
+            <p>Screenshot tiket ini terus kirim ke aku ya.</p>
+          </div>
+          <div class="ash"><span>Hangus</span></div>
+        </div>
+      </div>
+      <div class="pn" id="p2">
+        <div class="gd">
+          <div class="gc"><div class="ic" data-i="heart"></div>Semoga kamu sehat terus dan bisa terus semangat</div>
+          <div class="gc"><div class="ic" data-i="star"></div>Semoga hari-hari kamu selalu dilimpahkan hal baik</div>
+          <div class="gc"><div class="ic" data-i="heart"></div>Semoga yang kamu cita-citain pelan-pelan kesampaian</div>
+          <div class="gc"><div class="ic" data-i="star"></div>Semoga kita bisa terus bareng-bareng</div>
+        </div>
+      </div>
+      <div class="pn" id="p3">
+        <ul class="rs">
+          <li>Kamu selalu ada buat aku, walau kadang kita lebih banyak chat</li>
+          <li>Kamu sabar ngadepin aku, padahal aku sering nyebelin</li>
+          <li>Kita tetap bareng walau sering ribut hal sepele</li>
+          <li>Kamu bikin aku jadi punya target</li>
+          <li>Bareng kamu, hal-hal kecil jadi seru</li>
+        </ul>
+      </div>
+      <div class="pn" id="p4">
+        <button class="env" id="env" aria-label="Buka surat"></button>
+        <p class="msg" id="hint">Ada surat buat kamu, tap buat buka</p>
+        <div class="ltr" id="ltr"></div>
+      </div>
+    </div>
+    <p class="ft">dibuat khusus buat kamu</p>
+  </div>
+</section>
+<script>
+var NAME = "Arah Sipit";
+var LETTER = "Arah, selamat ulang tahun ya!\n\nAku sadar kita kadang selalu banyak masalah, bahkan cuma karena hal-hal kecil. Semoga kita selalu bisa ngadepin semua masalah bareng-bareng, cari solusi bareng, dan memperbaiki diri bareng. Dan semoga kita bisa mencapai apa yang kita harapin bareng-bareng juga.\n\nSemoga umur baru kamu isinya hal-hal yang baik untuk kamu.\n\nSayang kamu, Arah";
+var END = new Date(2026, 11, 5, 23, 59, 59).getTime(), PREVIEW = location.hash === "#hangus";
+var $ = function(s){return document.querySelector(s)};
+var PAL = {k:"#2a1a2e",w:"#ffffff",e:"#c4226f",c:"#ff9fcd",p:"#ff5fae",q:"#d92d86",t:"#8a2a5c",y:"#ffe14d",o:"#ff9a1f",r:"#ff4f4f",g:"#e3d8ea",l:"#c9a8ff",a:"#4cc3ff",b:"#ffe26b",m:"#7ef0c4"};
+function px(m){
+  var h = m.length, w = m[0].length, s = '<svg viewBox="0 0 ' + w + ' ' + h + '" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg">';
+  m.forEach(function(r, y){for (var x = 0; x < w; x++){var c = PAL[r[x]]; if (c) s += '<rect x="' + x + '" y="' + y + '" width="1" height="1" fill="' + c + '"/>'}});
+  return s + "</svg>";
+}
+var M = {
+  ghost:["....kkkkkk....","..kkwwwwwwkk..",".kwwwwwwwwwwk.",".kwwwwwwwwwwk.","kwwweewwweewwk","kwwweewwweewwk","kwwweewwweewwk","kwccwwwwwwccwk","kwwwwwwwwwwwwk","kwwwwwwwwwwwwk",".kwwwwwwwwwwk.",".kwwkwwwwkwwk.","..kk.kwwk.kk.."],
+  cake:["....a...b...m....","....a...b...m....",".kkkkkkkkkkkkkkk.",".kwwwwwwwwwwwwwk.",".kwpwwpwwpwwpwwk.",".kpppppppppppppk.",".kpppppppppppppk.",".kpyypyypyypyypk.",".kpppppppppppppk.",".kkkkkkkkkkkkkkk.","lllllllllllllllll"],
+  heart:[".pp.pp.","ppppppp","ppppppp",".ppppp.","..ppp..","...p..."],
+  star:["..y..","..y..","yyyyy","..y..","..y.."],
+  tree:["...ppppp...","..ppppppp..",".ppppqpppp.","pppppppppqp","ppqpppppppp",".pppppqppp.","..ppppppp..","....ttt....","....ttt....","....ttt....","...ttttt..."],
+  cloud:[".....wwwww........","...wwwwwwwww.www..",".wwwwwwwwwwwwwwww.","wwwwwwwwwwwwwwwwww","wwwwwwwwwwwwwwwwww",".wwwwwwwwwwwwwwww.","..gggggggggggggg.."],
+  flame:[".y.","yoy","oro",".o."],
+  env:["kkkkkkkkkkkkkk","kkppppppppppkk","kpkppppppppkpk","kppkppppppkppk","kpppkppppkpppk","kppppkppkppppk","kpppppkkpppppk","kppppppppppppk","kppppppppppppk","kkkkkkkkkkkkkk"]
+};
+
+function mk(el, t){
+  t.split(" ").forEach(function(w){
+    var g = document.createElement("span"); g.className = "w";
+    for (var i = 0; i < w.length; i++){var s = document.createElement("span"); s.textContent = w[i]; s.style.animationDelay = (i * .1) + "s"; g.appendChild(s)}
+    el.appendChild(g); el.appendChild(document.createTextNode(" "));
+  });
+}
+mk($("#h1"), "Happy Birthday,"); mk($("#nm"), NAME);
+$("#lgi").innerHTML = px(M.heart); $("#bub").innerHTML = px(M.heart); $("#gh").innerHTML = px(M.ghost);
+$("#cks").innerHTML = px(M.cake); $("#sti").innerHTML = px(M.star); $("#env").innerHTML = px(M.env);
+document.querySelectorAll(".fm").forEach(function(e){e.innerHTML = px(M.flame)});
+document.querySelectorAll("[data-t]").forEach(function(e){e.innerHTML = px(M.tree)});
+document.querySelectorAll(".ic").forEach(function(e){e.innerHTML = px(M[e.dataset.i])});
+
+var i;
+for (i = 0; i < 3; i++){
+  var c = document.createElement("div"); c.className = "cl"; c.innerHTML = px(M.cloud);
+  c.style.top = (6 + i * 15) + "%"; c.style.animationDuration = (60 + i * 18) + "s"; c.style.animationDelay = (-i * 25) + "s";
+  $("#hero").appendChild(c);
+}
+for (i = 0; i < 12; i++){
+  var f = document.createElement("div"); f.className = "f"; f.innerHTML = px(i % 2 ? M.star : M.heart);
+  f.style.width = (12 + Math.random() * 10) + "px"; f.style.left = Math.random() * 96 + "%";
+  f.style.animationDuration = (10 + Math.random() * 10) + "s"; f.style.animationDelay = (-Math.random() * 20) + "s";
+  $("#fx").appendChild(f);
+}
+
+var sd = 7;
+function rn(){sd = (sd * 9301 + 49297) % 233280; return sd / 233280}
+function jag(el, st, amp){
+  var w = el.offsetWidth, n = Math.ceil(w / st), y = amp / 2, p = []; sd = w + 3;
+  for (var k = 0; k < n; k++){
+    y = Math.max(0, Math.min(amp, y + (rn() < .5 ? -st : st)));
+    p.push((k * st) + "px " + y + "px", Math.min((k + 1) * st, w) + "px " + y + "px");
+  }
+  p.push("100% 100%", "0 100%"); el.style.clipPath = "polygon(" + p.join(",") + ")";
+}
+function jall(){
+  document.querySelectorAll(".j").forEach(function(e){jag(e, 12, 36)});
+  jag($("#pz"), 16, 32);
+}
+jall(); addEventListener("resize", jall);
+
+$("#go").onclick = function(){$("#pz").scrollIntoView({behavior:"smooth"})};
+document.querySelectorAll(".tab").forEach(function(t){
+  t.onclick = function(){
+    document.querySelectorAll(".tab").forEach(function(x){x.classList.remove("on")});
+    document.querySelectorAll(".pn").forEach(function(x){x.classList.remove("on")});
+    t.classList.add("on"); $("#" + t.dataset.p).classList.add("on");
+  };
+});
+
+var COLS = ["#ec3a8c","#ffe26b","#7ef0c4","#4cc3ff","#b58bff","#ffffff"];
+var cv = $("#cv"), cx = cv.getContext("2d"), ps = [], run = false;
+function rs(){cv.width = innerWidth; cv.height = innerHeight}
+rs(); addEventListener("resize", rs);
+function burst(x, y, n){
+  for (var k = 0; k < (n || 110); k++){
+    var a = Math.random() * Math.PI * 2, s = 4 + Math.random() * 9, z = 6 + Math.random() * 6;
+    ps.push({x:x, y:y, vx:Math.cos(a) * s, vy:Math.sin(a) * s - 5, z:z, c:COLS[k % 6], l:1});
+  }
+  if (!run){run = true; requestAnimationFrame(tick)}
+}
+function tick(){
+  cx.clearRect(0, 0, cv.width, cv.height);
+  ps = ps.filter(function(p){return p.l > 0 && p.y < cv.height + 20});
+  ps.forEach(function(p){
+    p.x += p.vx; p.y += p.vy; p.vy += .28; p.vx *= .985; p.l -= .006;
+    cx.globalAlpha = Math.max(p.l, 0); cx.fillStyle = p.c; cx.fillRect(Math.round(p.x), Math.round(p.y), p.z, p.z);
+  });
+  cx.globalAlpha = 1;
+  if (ps.length) requestAnimationFrame(tick); else run = false;
+}
+
+var shown = false;
+function over(){return PREVIEW || Date.now() > END}
+function p2(n){return n < 10 ? "0" + n : n}
+function tickCd(){
+  if (over()){burn(); return}
+  var s = (END - Date.now()) / 1000 | 0;
+  $("#cd").textContent = "Sisa " + (s / 86400 | 0) + " hari " + p2(s % 86400 / 3600 | 0) + ":" + p2(s % 3600 / 60 | 0) + ":" + p2(s % 60);
+}
+function burn(){
+  var t = $("#tk"); if (t.classList.contains("burn")) return;
+  t.classList.add("burn"); $("#cd").textContent = "Hangus";
+  var f = document.createElement("div"); f.className = "fr"; f.innerHTML = Array(10).join(px(M.flame)); t.appendChild(f);
+  var t0 = Date.now(), iv = setInterval(function(){
+    var e = Date.now() - t0; if (e > 3900){clearInterval(iv); return}
+    var m = document.createElement("i"); m.className = "em";
+    m.style.left = Math.random() * 100 + "%"; m.style.bottom = (e / 40) + "%"; t.appendChild(m);
+    setTimeout(function(){m.remove()}, 1200);
+  }, 80);
+  setTimeout(function(){t.classList.add("done")}, 4000);
+}
+function reveal(){
+  if (shown || $("#tk").classList.contains("on")) return;
+  var t = $("#tk"); t.classList.add("on");
+  if (over()){$("#cd").textContent = ""; setTimeout(function(){shown = true; burn()}, 1000)}
+  else {shown = true; tickCd()}
+  setTimeout(function(){t.scrollIntoView({behavior:"smooth", block:"center"})}, 400);
+}
+setInterval(function(){if (shown) tickCd()}, 1000);
+
+var ck = $("#ck");
+function blow(){
+  var out = ck.classList.toggle("out");
+  $("#blow").textContent = out ? "Nyalain lagi" : "Tiup lilin";
+  $("#msg").textContent = out ? "Yeay, lilinnya mati! Semoga wish kamu kesampaian. Ada tiket buat kamu di bawah." : "Nyala lagi nih, make a wish sekali lagi.";
+  if (out){var r = ck.getBoundingClientRect(); burst(r.left + r.width / 2, r.top, 150); reveal()}
+}
+$("#blow").onclick = blow; ck.onclick = blow;
+
+var opened = false;
+$("#env").onclick = function(){
+  if (opened) return; opened = true; $("#hint").textContent = "";
+  var r = this.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 2, 140);
+  var L = $("#ltr"), n = 0; L.classList.add("on");
+  var t = setInterval(function(){L.textContent = LETTER.slice(0, ++n); if (n >= LETTER.length) clearInterval(t)}, 26);
+};
+
+var last = 0;
+function sp(x, y){
+  var n = Date.now(); if (n - last < 45) return; last = n;
+  var e = document.createElement("i"); e.className = "sp";
+  e.style.left = x + "px"; e.style.top = y + "px"; e.style.background = COLS[Math.random() * 5 | 0];
+  document.body.appendChild(e); setTimeout(function(){e.remove()}, 700);
+}
+addEventListener("pointermove", function(e){sp(e.clientX, e.clientY)});
+addEventListener("touchmove", function(e){var t = e.touches[0]; if (t) sp(t.clientX, t.clientY)}, {passive:true});
+addEventListener("pointerdown", function(e){burst(e.clientX, e.clientY, 20)});
+setTimeout(function(){burst(innerWidth / 2, innerHeight / 3, 140)}, 700);
+</script>
+</body>
+</html>
